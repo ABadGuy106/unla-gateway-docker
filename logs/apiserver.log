@@ -1,0 +1,11 @@
+{"level":"info","time":"2026-01-03 17:56:44","caller":"apiserver/main.go:318","msg":"Starting apiserver","version":"v0.9.0\n"}
+{"level":"info","time":"2026-01-03 17:56:44","caller":"apiserver/main.go:92","msg":"Initializing database","type":"sqlite"}
+{"level":"info","time":"2026-01-03 17:56:44","caller":"apiserver/main.go:97","msg":"Database initialized","type":"sqlite"}
+{"level":"info","time":"2026-01-03 17:56:44","caller":"storage/factory.go:13","msg":"Initializing storage","type":"db"}
+{"level":"info","time":"2026-01-03 17:56:44","caller":"handler/mcp.go:89","msg":"starting MCP capabilities background refresh","interval":120}
+{"level":"info","time":"2026-01-03 17:56:44","caller":"apiserver/main.go:281","msg":"Server starting","port":"5234"}
+{"level":"info","time":"2026-01-03 17:56:44","caller":"handler/mcp.go:153","msg":"capabilities refreshed","tenant":"boe","name":"baidu","tools":1,"prompts":0,"resources":0,"resource_templates":0}
+{"level":"info","time":"2026-01-03 17:58:44","caller":"handler/mcp.go:153","msg":"capabilities refreshed","tenant":"boe","name":"baidu","tools":1,"prompts":0,"resources":0,"resource_templates":0}
+{"level":"info","time":"2026-01-03 18:00:44","caller":"handler/mcp.go:153","msg":"capabilities refreshed","tenant":"boe","name":"baidu","tools":1,"prompts":0,"resources":0,"resource_templates":0}
+{"level":"info","time":"2026-01-03 18:02:44","caller":"handler/mcp.go:153","msg":"capabilities refreshed","tenant":"boe","name":"baidu","tools":1,"prompts":0,"resources":0,"resource_templates":0}
+{"level":"info","time":"2026-01-03 18:04:44","caller":"handler/mcp.go:153","msg":"capabilities refreshed","tenant":"boe","name":"baidu","tools":1,"prompts":0,"resources":0,"resource_templates":0}

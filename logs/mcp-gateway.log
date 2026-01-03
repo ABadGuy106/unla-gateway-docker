@@ -1,0 +1,27 @@
+{"level":"info","time":"2026-01-03 17:56:44","caller":"mcp-gateway/main.go:144","msg":"Loaded configuration","path":"/app/configs/mcp-gateway.yaml"}
+{"level":"info","time":"2026-01-03 17:56:44","caller":"mcp-gateway/main.go:160","msg":"Starting mcp-gateway","version":"v0.9.0\n"}
+{"level":"info","time":"2026-01-03 17:56:44","caller":"storage/factory.go:13","msg":"Initializing storage","type":"db"}
+{"level":"info","time":"2026-01-03 17:56:44","caller":"session/factory.go:23","msg":"Initializing session store","type":"memory"}
+{"level":"info","time":"2026-01-03 17:56:44","caller":"storage/factory.go:13","msg":"Initializing auth storage","type":"memory"}
+{"level":"info","time":"2026-01-03 17:56:44","caller":"core/server.go:302","msg":"Updating MCP configuration"}
+{"level":"info","time":"2026-01-03 17:56:44","caller":"core/server.go:316","msg":"loading all MCP configurations","count":1}
+{"level":"info","time":"2026-01-03 17:56:44","caller":"core/server.go:354","msg":"initializing server state"}
+{"level":"info","time":"2026-01-03 17:56:44","caller":"state/state.go:81","msg":"registered router","tenant":"boe","prefix":"/boe/ai/search","server":"AISearch"}
+{"level":"info","time":"2026-01-03 17:56:44","caller":"core/server.go:362","msg":"server configuration loaded","server_count":0,"tool_count":0,"router_count":1}
+{"level":"info","time":"2026-01-03 17:56:46","caller":"core/middleware.go:48","msg":"request started","method":"GET","path":"/boe/ai/search/sse","remote_addr":"192.168.0.110:37220","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) CherryStudio/1.7.8 Chrome/140.0.7339.249 Electron/38.7.0 Safari/537.36"}
+{"level":"info","time":"2026-01-03 17:56:46","caller":"core/sse.go:85","msg":"establishing SSE connection","session_id":"a1bf192d-1bd6-44b4-9be9-60472a1d1db9","prefix":"/boe/ai/search","remote_addr":"192.168.0.110:37220","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) CherryStudio/1.7.8 Chrome/140.0.7339.249 Electron/38.7.0 Safari/537.36"}
+{"level":"info","time":"2026-01-03 17:56:46","caller":"core/sse.go:132","msg":"SSE connection ready","session_id":"a1bf192d-1bd6-44b4-9be9-60472a1d1db9","prefix":"/boe/ai/search","remote_addr":"192.168.0.110:37220"}
+{"level":"info","time":"2026-01-03 17:58:43","caller":"core/middleware.go:48","msg":"request started","method":"POST","path":"/boe/ai/search/message","remote_addr":"192.168.0.110:54508","user_agent":"node"}
+{"level":"info","time":"2026-01-03 17:58:43","caller":"core/middleware.go:78","msg":"request completed successfully","method":"POST","path":"/boe/ai/search/message","remote_addr":"192.168.0.110:54508","user_agent":"node","status":202,"size":8,"latency":0.000714811,"client_ip":"192.168.0.110"}
+{"level":"info","time":"2026-01-03 17:58:43","caller":"core/middleware.go:48","msg":"request started","method":"POST","path":"/boe/ai/search/message","remote_addr":"192.168.0.110:54508","user_agent":"node"}
+{"level":"info","time":"2026-01-03 17:58:43","caller":"core/middleware.go:78","msg":"request completed successfully","method":"POST","path":"/boe/ai/search/message","remote_addr":"192.168.0.110:54508","user_agent":"node","status":202,"size":8,"latency":0.267308796,"client_ip":"192.168.0.110"}
+{"level":"info","time":"2026-01-03 17:58:46","caller":"core/middleware.go:48","msg":"request started","method":"POST","path":"/boe/ai/search/message","remote_addr":"192.168.0.110:54508","user_agent":"node"}
+{"level":"info","time":"2026-01-03 17:58:46","caller":"core/middleware.go:78","msg":"request completed successfully","method":"POST","path":"/boe/ai/search/message","remote_addr":"192.168.0.110:54508","user_agent":"node","status":202,"size":8,"latency":0.000964284,"client_ip":"192.168.0.110"}
+{"level":"info","time":"2026-01-03 17:58:46","caller":"core/middleware.go:48","msg":"request started","method":"POST","path":"/boe/ai/search/message","remote_addr":"192.168.0.110:54508","user_agent":"node"}
+{"level":"info","time":"2026-01-03 17:58:47","caller":"core/middleware.go:78","msg":"request completed successfully","method":"POST","path":"/boe/ai/search/message","remote_addr":"192.168.0.110:54508","user_agent":"node","status":202,"size":8,"latency":1.000134975,"client_ip":"192.168.0.110"}
+{"level":"info","time":"2026-01-03 18:00:57","caller":"core/sse.go:184","msg":"SSE client disconnected","session_id":"a1bf192d-1bd6-44b4-9be9-60472a1d1db9","remote_addr":"192.168.0.110:37220"}
+{"level":"info","time":"2026-01-03 18:00:57","caller":"core/middleware.go:78","msg":"request completed successfully","method":"GET","path":"/boe/ai/search/sse","remote_addr":"192.168.0.110:37220","user_agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) CherryStudio/1.7.8 Chrome/140.0.7339.249 Electron/38.7.0 Safari/537.36","status":200,"size":8795,"latency":250.668172265,"client_ip":"192.168.0.110"}
+{"level":"info","time":"2026-01-03 18:05:34","caller":"mcp-gateway/main.go:255","msg":"Received shutdown signal, starting graceful shutdown"}
+{"level":"info","time":"2026-01-03 18:05:34","caller":"core/server.go:273","msg":"shutting down server"}
+{"level":"info","time":"2026-01-03 18:05:34","caller":"mcp-gateway/main.go:266","msg":"MCP server shutdown completed successfully"}
+{"level":"info","time":"2026-01-03 18:05:34","logger":"notifier.signal","caller":"notifier/signal.go:62","msg":"Signal handler stopped"}

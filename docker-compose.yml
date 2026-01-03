@@ -1,0 +1,23 @@
+version: "3.7"
+
+services:
+    unla-mcp-gateway:
+        container_name: unla-mcp-gateway
+        image: registry.ap-southeast-1.aliyuncs.com/amoylab/unla-allinone:v0.9.0
+        restart: unless-stopped
+        environment:
+          TZ: Asia/Shanghai
+          APISERVER_JWT_SECRET_KEY: boe_ai_agent
+          SUPER_ADMIN_USERNAME: boe
+          SUPER_ADMIN_PASSWORD: boe123
+        volumes:
+          -  ./configs:/app/configs
+          -  ./data:/app/data
+          -  .env.allinone:/app/.env
+          -  ./logs:/var/log/unla:rw
+        ports:
+          -  28080:80
+          -  5234:5234
+          -  38765:5235
+          -  5335:5335
+          -  5236:5236
